@@ -1,6 +1,6 @@
 # 📚 AskMyPDF — RAG Chatbot
 
-A simple **Retrieval-Augmented Generation (RAG)** chatbot that answers questions about your PDFs and shows the exact passages it used as evidence. Built for **Codegnan Open Saturday, Episode 06**.
+A simple **Retrieval-Augmented Generation (RAG)** chatbot that answers questions about your PDFs and shows the exact passages it used as evidence. 
 
 ## ✨ Features
 
@@ -128,6 +128,3 @@ Optional flags: `--pdf your.pdf` and `--question "your question"`.
 
 Streamlit · ChromaDB · sentence-transformers · pypdf · LangChain text splitters · Groq / Google Gemini
 
-## 🙌 Acknowledgements
-
-Created for the Codegnan Open Saturday series, Episode 06.
