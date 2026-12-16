@@ -38,8 +38,8 @@ Question → vector search + keyword search → RRF fusion → Top-K passages �
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/RAG-Chatbot-Open-Saturday.git
-cd RAG-Chatbot-Open-Saturday
+git clone https://github.com/bharathkumaritte/RAG-CHATBOT.git
+cd RAG-CHATBOT
 ```
 
 ### 2. Create a virtual environment and install dependencies
